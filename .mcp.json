@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-gtm-suite@1.14.16"
+        "@mambalabsdev/mcp-gtm-suite@1.14.18"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
